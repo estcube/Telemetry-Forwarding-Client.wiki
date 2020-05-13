@@ -1,1 +1,3 @@
-Welcome to the Telemetry-Forwarding-Client wiki!
+The ESTCube-2 telemetry forwarding client (decoder and relay) is open-source software, which allows radio amateurs from around the world, to downlink telemetry data sent by the satellite and see the received results locally. It relays the received packets to Mission Control of ESTCube.
+
+This allows the ESTCube team to receive telemetry data, even when the satellite isn't accessible from Estonia. This is important, because the fly-over times of the satellite are relatively brief. The system will be a cross-platform console application that interfaces with a TNC and serves a frontend for browsers, which handles the displaying of data.
