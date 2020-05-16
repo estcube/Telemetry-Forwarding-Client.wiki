@@ -38,3 +38,17 @@ To run the client, run the `src/main.py` file with Python 3 (e.g. `python3 src/m
 When client is running, you can open your browser, which has to have JavaScript enabled, and go to `localhost:5000` (if port 5000 was not changed in `configuration.ini`) to view the web front-end.
 
 ![Telemetry Client home screen](images/home/home_screen.png)
+
+## Configuration file
+
+The configuration file is `configuration.ini`.
+When the client is running, most configuration parameters can be modified through the front-end as well.
+
+**WARNING: The configuration file itself should only be changed while the client is not running. The client will only read the values from the file during startup and may overwrite the values changed during execution.**
+
+The more detailed description of configuration parameters can be seen [here](/configuration.md).
+
+A custom path for the configuration file can also be given, when the program is run with the argument `-c <file-path>`.
+In this case, the file path is relative to the users working directory.
+
+The sample file contains comments explaining what the parameters do.
