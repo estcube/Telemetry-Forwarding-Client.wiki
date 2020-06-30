@@ -6,7 +6,7 @@ Once the front-end is built, the application can be packaged into a minimal dist
 
 ## Universal
 
-The universal package can be built, using the `client/build.sh` shell script. It mostly just does file copying a renaming.
+The universal package can be built, using the `build.sh` shell script in the client directory. It mostly just does file copying a renaming.
 The end result will be put into the `dist` folder.
 
 ## Windows
