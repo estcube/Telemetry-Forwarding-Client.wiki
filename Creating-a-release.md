@@ -6,7 +6,7 @@ Once the front-end is built, the application can be packaged into a minimal dist
 
 ## Universal
 
-The universal package can be built, using the `client/build.sh` shell script. It mostly just does file copying a renaming.
+The universal package can be built using a shell script `sh client/build.sh`. It mostly just does file copying a renaming.
 The end result will be put into the `dist` folder.
 
 ## Windows
@@ -17,7 +17,9 @@ Creating a release should be pretty straightforward, have a look at their instru
 
 ### Using the pyinstaller
 
-When running `pyinstaller`, the `csv` module has to be marked as a hidden import alongside all the modules that `src/icp.py` imports.
+First run the command `pyinstaller src\main.py` in the client folder.
+This creates the main.spec file that pyinstaller will be using to create the executable.
+Note that when running `pyinstaller`, the `csv` module has to be marked as a hidden import alongside all the modules that `src/icp.py` imports.
 This means that after running the pyinstaller you need to modify the created `.spec` file and make sure the following is things are included in the file.
 
 ```python
@@ -26,8 +28,13 @@ hiddenimports=['csv', 'apsw', 'enum', 'kaitaistruct', 'pkg_resources'],
 # Optional module or package (the Python name, not the path name) that will be ignored (as though it was not found).
 excludes=['icp'],
 ```
+Secondly, make sure the `pathex` is set up correctly. It should point to your Python3 libs and the client directory.
+```python
+# Name an import not visible in the code of the script(s). This option can be used multiple times.
+pathex=['C:\\Users\\Estcuboid\\AppData\\Local\\Programs\\Python\\Python37-32\\Lib', 'C:\\Users\\..\\Telemetry-Forwarding-Client\\client'],
+```
 
-Now you should be ready to run pyinstaller on the generated `.spec` file.
+Now you should be ready to run pyinstaller on the generated `.spec` file by simply running `pyinstaller main.spec`.
 It should create a `dist` folder and that's where the built `main.exe` should be.
 
 ### Creating a release folder
