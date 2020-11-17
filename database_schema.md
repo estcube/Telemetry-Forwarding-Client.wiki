@@ -7,7 +7,7 @@ yet) and runs the table creation commands, which create the tables if they do no
 
 ## Schema
 
-Two tables are used. The first one is used for logging all the AX.25 frames with matching `SRC` along with recived timestamp. The table also includes a boolean that show if the AX.25 needs a relay or not.
+Two tables are used. The first one is used for logging all the AX.25 frames with matching `SRC` along with recived timestamp. The table also includes a boolean that shows if the AX.25 needs a relay or not.
 
 ```sql
 create table if not exists ax_frame (
