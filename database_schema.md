@@ -7,35 +7,24 @@ yet) and runs the table creation commands, which create the tables if they do no
 
 ## Schema
 
-Three tables are used. The first one is used for logging all the AX.25 frames with a matching `SRC`
-along with the receive timestamp.
+Two tables are used. The first one is used for logging all the AX.25 frames with matching `SRC` along with recived timestamp. The table also includes a boolean that show if the AX.25 needs a relay or not.
 
 ```sql
 create table if not exists ax_frame (
-    time text,
-    data blob
+	frame_id integer primary key autoincrement,
+    frame_data blob,
+    needs_relay bit,
+    frame_timestamp text
 );
 ```
 
-The second table holds a record for each decoded telemetry packet received, along with the receive
-timestamp and the timestamp of when the packet was sent, taken from within the received packet.
-
+The second table holds a record for each decoded telemetry packet received as JSON, along with the timestamp of when the packet was sent, taken from within the received packet.
 ```sql
 create table if not exists telemetry_packet (
-    id integer primary key autoincrement,
-    packet_timestamp text,
-    receive_timestamp text
-);
-```
-
-The third table holds key value records for telemetry_packets, with one row for each field. The
-`field_name` represents the id of the field in the `telemetry.json` configuration.
-
-```sql
-create table is not exists telemetry_field (
-    field_name text,
-    value text,
-    packet_id integer,
-    foreign key(packet_id) references telemetry_packet(id)
+packet_id integer primary key autoincrement,
+packet_json text,
+frame_id integer,
+packet_timestamp integer,
+foreign key(frame_id) references ax_frame(frame_id)
 );
 ```
