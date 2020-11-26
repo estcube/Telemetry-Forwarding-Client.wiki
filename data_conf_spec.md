@@ -12,6 +12,7 @@ Example: [client/kaitai/eps.ksy](../blob/master/client/kaitai/eps.ksy)
 The configuration that is used to display the data in the frontend, is written in a JSON configuration.
 
 The configuration structure will be as follows:
+
 ```json
 {
   "prefix": "data.payload",
