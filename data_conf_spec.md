@@ -5,7 +5,7 @@
 The AX.25 frame payload structure is to be described in a [Kaitai](https://kaitai.io/) structure file.
 This configuration will specify, how the payload blob is broken down into different pieces.
 
-Example: [client/kaitai/eps.ksy](blob/master/client/kaitai/eps.ksy)
+Example: [client/kaitai/eps.ksy](../blob/master/client/kaitai/eps.ksy)
 
 ## Telemetry fields
 
