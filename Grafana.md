@@ -1,5 +1,3 @@
-# Grafana
-
 ## Plugins used
 
 * [Grafana sqlite datasource](https://github.com/estcube/grafana-sqlite-datasource)
