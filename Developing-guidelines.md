@@ -29,26 +29,26 @@ Both files are then overwritten to the configured path and the kaitai file is co
 
 More information on the configuration files can be found in the [documentation](/doc/data_conf_spec.md).
 
-### Kaitai compiler
+## Kaitai compiler
 
 For updating the telemetry configuration files to work, the [Kaitai Struct Compiler](http://kaitai.io/) must be downloaded.
 The `kaitai-compiler-path` configuration parameter in the client configuration must point to the executable file.
 
-Install Kaitai Struct Compiler
+### Install Kaitai Struct Compiler
 
-# Import GPG key, if you never used any BinTray repos before
-sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv 379CE192D401AB61
-# Add stable repository
-echo "deb https://dl.bintray.com/kaitai-io/debian jessie main" | sudo tee /etc/apt/sources.list.d/kaitai.list
-# Update local apt repositories
-sudo apt update -y
-# Installl Kaitai struct compiler
-sudo apt install kaitai-struct-compiler -y
+Import GPG key, if you never used any BinTray repos before: `sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv 379CE192D401AB61`
 
-Compile the KSY files to certain directory
-    kaitai-struct-compiler -t python -d ../src main_kaitai.ksy
-OR compile and move them manually
-    kaitai-struct-compiler -t python main_kaitai.ksy
+Add stable repository: `echo "deb https://dl.bintray.com/kaitai-io/debian jessie main" | sudo tee /etc/apt/sources.list.d/kaitai.list`
+
+Update local apt repositories: `sudo apt update -y`
+
+Install Kaitai struct compiler: `sudo apt install kaitai-struct-compiler -y`
+
+### Compile the files
+
+Compile the KSY files to certain directory: `kaitai-struct-compiler -t python -d ../src main_kaitai.ksy` OR
+
+compile and move them manually: `kaitai-struct-compiler -t python main_kaitai.ksy`
 
 ## Front-end development
 
