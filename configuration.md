@@ -160,10 +160,10 @@ If this is `True`, more extensive logging is output into the console.
 
 Type: **string** (url)
 
-URL of the tle endpoint
+URL of the tle endpoint.
 
 ### logs
 
-Type **string** (path)
+Type: **string** (path)
 
-The path where packet logs are kept
+The path where packet logs are kept.
