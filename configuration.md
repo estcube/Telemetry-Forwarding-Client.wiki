@@ -155,3 +155,15 @@ The port on which the frontend is served to `localhost`.
 Type: **boolean** (`True` / `False`)
 
 If this is `True`, more extensive logging is output into the console.
+
+### tle-url
+
+Type: **string** (url)
+
+URL of the tle endpoint
+
+### logs
+
+Type **string** (path)
+
+The path where packet logs are kept
