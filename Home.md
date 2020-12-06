@@ -37,7 +37,8 @@ To run the client, run the `src/main.py` file with Python 3 (e.g. `python3 src/m
 
 When client is running, you can open your browser, which has to have JavaScript enabled, and go to `localhost:5000` (if port 5000 was not changed in `configuration.ini`) to view the web front-end.
 
-![Telemetry Client home screen](images/home/home_screen.png)
+![Homescreen](https://user-images.githubusercontent.com/44495572/101282434-db364880-37dd-11eb-80e5-42f46ee71014.gif)
+
 
 ## Configuration file
 
