@@ -105,37 +105,29 @@ Type: **string** (path)
 
 The path to the database. If a database doesn't exist on the given path, one will be created.
 
+### logs
+
+Type: **string** (path)
+
+The path where packet logs are kept.
+
 ### static-files-path
 
 Type: **string** (path)
 
 The path to the folder that contains all the static frontend files to be served by the client.
 
-### telemetry-configuration
-
-Type: **string** (path)
-
-The path to the file that contains the specification of fields in the telemetry payload.
-
-### kaitai-configuration
-
-Type: **string** (path)
-
-The path to the kaitai file that contains the specification of the structure of the AX.25 payload.
-
-### telemetry-configuration-url
+### tle-url
 
 Type: **string** (url)
 
-The endpoint from which the new telemetry configuration is downloaded when an update to the
-configuration is triggered.
+URL of the tle endpoint.
 
-### packet-structure-url
+### versions
 
 Type: **string** (url)
 
-The endpoint from which the new kaitai configuration is downloaded when an update to the
-configuration is triggered.
+URL of the latest version check endpoint.
 
 ### kaitai-compiler-path
 
@@ -156,14 +148,28 @@ Type: **boolean** (`True` / `False`)
 
 If this is `True`, more extensive logging is output into the console.
 
-### tle-url
+### automatic-updating
 
-Type: **string** (url)
+Type: **boolean** (`True` / `False`)
 
-URL of the tle endpoint.
+Turns on automatic updating for the client.
 
-### logs
+### relay-interval
+
+Type: **int**
+
+Interval between relaying all unrelayed packets in seconds
+
+### lost-packet-count
+
+Type: **int**
+
+Number of packets lost in a row to stop relay
+
+### grafana-database
 
 Type: **string** (path)
 
-The path where packet logs are kept.
+The path to the grafana.db
+
+
