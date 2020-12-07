@@ -18,7 +18,7 @@ The system will be a cross-platform console application that interfaces with a [
 * kiss ([Use this repository](https://github.com/estcube/kiss))
 * apsw ([Github](https://github.com/rogerbinns/apsw)) ([Do not install from PyPI!](https://rogerbinns.github.io/apsw/download.html#easy-install-pip-pypi))
 
-The libraries can be installed with pip using the `requirments.txt` file in the distribution folder (except `apsw`, see the link in list for instructions): `pip install --user -r requirements.txt`
+The libraries can be installed with pip using the `requirements.txt` file in the distribution folder (except `apsw`, see the link in list for instructions): `pip install --user -r requirements.txt`
 
 For installing KISS, use the forked repository: `pip install --user git+https://github.com/estcube/kiss`
 
