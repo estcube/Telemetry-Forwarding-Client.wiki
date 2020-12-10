@@ -35,6 +35,9 @@ The executable file will run the client and serve the front-end on the configure
 The universal package includes the python source files, which have to be run with a Python 3 runtime that has the [dependencies](##Dependencies) installed.
 To run the client, run the `src/main.py` file with Python 3 (e.g. `python3 src/main.py`).
 
+**For Debian based distros e.g. Ubuntu**
+Go into /client directory and **sudo sh linux_setup.sh** this will setup everything needed in your linux machine and will create a launcher in the root folder of this application where you can then launch it
+
 When client is running, you can open your browser, which has to have JavaScript enabled, and go to `localhost:5000` (if port 5000 was not changed in `configuration.ini`) to view the web front-end.
 
 ![Homescreen](https://user-images.githubusercontent.com/44495572/101282434-db364880-37dd-11eb-80e5-42f46ee71014.gif)
