@@ -5,4 +5,4 @@
 
 ## Customising
 
-Customising Grafana can be done on 'localhost:3000' (default location) and by logging in. The default username and password are both `admin`.
+Customising Grafana can be done on `localhost:3000` (default location) and by logging in. The default username and password are both `admin`.
