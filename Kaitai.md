@@ -67,7 +67,7 @@ seq:
 * type designates the attribute type (custom types can be added)
 * size is used when the value is a raw bite array
 * common_data uses common.ksy sequence as its value
-* spec_data stands for subssystem specific data and varies
+* spec_data stands for subssystem specific data and its type varies
 * switch-on is a simple switch statement (uses attribute src as the value)
 
 ### Types
@@ -106,6 +106,7 @@ types:
 
 * custom types that are used in the sequence
 * com and obcs use 2 other files
+* broad, mcs, nodes and invalid_mac are not implemented
 
 ### For more information, check out Kaitai [[user guide|https://doc.kaitai.io/user_guide.html]]!
 
