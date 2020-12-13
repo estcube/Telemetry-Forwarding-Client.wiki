@@ -10,6 +10,12 @@ Type: **boolean** (`True` / `False`)
 
 The received packets will only be relayed to Mission Control if this is turned on.
 
+### mission-name
+
+Type: **string**
+
+Mission name
+
 ### mcs-relay-url
 
 Type: **string** (url format)
