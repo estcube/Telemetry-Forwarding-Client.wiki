@@ -1,6 +1,6 @@
 ## Kaitai configuration explained
 
-This page explains the main.ksy configuration. 
+This page explains the main.ksy configuration. Other files use the same rules, but are less difficult!
 
 ### Meta
 
@@ -106,8 +106,6 @@ types:
 
 * custom types that are used in the sequence
 * com and obcs use 2 other files
-
-### Other files use the same rules, but are less difficult!
 
 ### For more information, check out Kaitai [[user guide|https://doc.kaitai.io/user_guide.html]]!
 
