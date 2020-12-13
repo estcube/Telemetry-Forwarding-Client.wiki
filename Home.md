@@ -27,11 +27,7 @@ The downloads for the package of latest release can be found [here](https://gith
 **WARNING: The client serves a front-end GUI to `localhost`, on a configured port (default 5000). This should not be opened to the**
 **public through the firewall, for the application is intended to only be run in a local environment and thus has no security guards implemented.**
 
-The windows package includes an `.exe` file with all the required dependencies.
-The executable file will run the client and serve the front-end on the configured port.
-
-The universal package includes the python source files, which have to be run with a Python 3 runtime that has the [dependencies](##Dependencies) installed.
-To run the client, run the `src/main.py` file with Python 3 (e.g. `python3 src/main.py`).
+The windows package includes an `.exe` file with all the required dependencies. To start the application, run the `LaunchClient.bat` which will start the executable file which in turn will run the client and serve the front-end on the configured port.
 
 **For Debian based distros e.g. Ubuntu**
 Go into /client directory and **sudo sh linux_setup.sh** this will setup everything needed in your linux machine and will create a launcher in the root folder of this application where you can then launch it
