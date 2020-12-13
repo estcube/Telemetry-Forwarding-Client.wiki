@@ -14,7 +14,7 @@ The received packets will only be relayed to Mission Control if this is turned o
 
 Type: **string**
 
-Mission name
+Mission name - used to download appropriate kaitai and grafana files
 
 ### mcs-relay-url
 
