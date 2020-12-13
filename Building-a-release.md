@@ -1,7 +1,3 @@
-# Packaging and creating a release
-
-Once you have fixed various bugs, added features and inadvertently created new bugs to fix in the future, it's time to make a release.
-
 ## Getting the latest build
 
 Both Linux and Windows use a .yml file to create a build. Both .yml files upload the build directly to github, which you can access from Actions or from the green checkmark next to the latest commit.
@@ -14,7 +10,7 @@ You can also add a new branch to the .yml file to test your build.
 
 ## Creating a release
 
-Navigate to the [[releases|../releases]] and go to "Draft a new release"
+Navigate to the [[releases|https://github.com/estcube/Telemetry-Forwarding-Client/releases]] page and go to "Draft a new release"
 
 ![Draft a new release](https://user-images.githubusercontent.com/44495572/102017369-49938180-3d6f-11eb-8320-70d0c2ee4998.png)
 
