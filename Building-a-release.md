@@ -17,11 +17,3 @@ Navigate to the [[releases|https://github.com/estcube/Telemetry-Forwarding-Clien
 Fill all the necessary fields and attach the build you want to use
 
 ![Attach build](https://user-images.githubusercontent.com/44495572/102017414-85c6e200-3d6f-11eb-89a7-82dd5c053475.png)
-
-Publish the release!
-
-## Making it public
-
-Releases are meant to be a easy way for people to use our program.
-
-Release guidelines to be written.
