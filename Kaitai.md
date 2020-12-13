@@ -1,6 +1,8 @@
 ## Kaitai configuration explained
 
-### Main
+This page explains the main.ksy configuration. 
+
+### Meta
 
 ```
 meta:
@@ -15,6 +17,15 @@ meta:
     - eps
     - sp
     - st
+```
+
+* id is the name of the file once it is compiled
+* little endian is used
+* other .ksy files can be imported
+
+### Sequence
+
+```
 seq:
   - id: dst
     type: u1
@@ -50,6 +61,18 @@ seq:
         13: invalid_mac
   - id: crc
     type: u2
+```
+
+* id is used to give the attribute a name
+* type designates the attribute type (custom types can be added)
+* size is used when the value is a raw bite array
+* common_data uses common.ksy sequence as its value
+* spec_data stands for subssystem specific data and varies
+* switch-on is a simple switch statement (uses attribute src as the value)
+
+### Types
+
+```
 types:
  broad:
   seq:
@@ -81,10 +104,8 @@ types:
      type: u1
 ```
 
-### Common
+* custom types that are used in the sequence
+* com and obcs use 2 other files
 
-
-### Subsystems
-
-For more information, check out Kaitai [[user guide|https://doc.kaitai.io/user_guide.html]]!
+### For more information, check out Kaitai [[user guide|https://doc.kaitai.io/user_guide.html]]!
 
