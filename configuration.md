@@ -135,13 +135,6 @@ Type: **string** (url)
 
 URL of the latest version check endpoint.
 
-### kaitai-compiler-path
-
-Type: **string** (path)
-
-The path to the kaitai-struct-compiler executable that will be run when an update to the
-configuration is triggered.
-
 ### frontend-port
 
 Type: **int** (1024 - 65535)
