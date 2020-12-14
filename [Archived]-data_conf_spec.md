@@ -1,4 +1,4 @@
-# This page is outdated. Refer to [this](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/data_conf_spec) instead.
+# This page is outdated. Refer to [this](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/Configuration) instead.
 
 ## Telemetry Data Configuration Specification
 
