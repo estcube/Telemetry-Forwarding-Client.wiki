@@ -1,3 +1,5 @@
+# This page is outdated. Refer to [this](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/data_conf_spec) instead.
+
 # Telemetry Data Configuration Specification
 
 ## AX.25 Payload structure
