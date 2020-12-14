@@ -1,3 +1,5 @@
+# This page is outdated. Refer [this](/wiki/Building-a-release) instead.
+
 # Packaging and creating a release
 
 Once you have fixed various bugs, added features and inadvertently created new bugs to fix in the future, it's time to make a [release](https://help.github.com/en/github/administering-a-repository/releasing-projects-on-github).
