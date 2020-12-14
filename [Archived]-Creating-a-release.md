@@ -1,6 +1,6 @@
 # This page is outdated. Refer to [this](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/Building-a-release) instead.
 
-# Packaging and creating a release
+## Packaging and creating a release
 
 Once you have fixed various bugs, added features and inadvertently created new bugs to fix in the future, it's time to make a [release](https://help.github.com/en/github/administering-a-repository/releasing-projects-on-github).
 Make sure everything works and build the front-end.
