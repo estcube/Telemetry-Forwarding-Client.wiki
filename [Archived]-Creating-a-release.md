@@ -1,4 +1,4 @@
-# This page is outdated. Refer [this](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/Building-a-release) instead.
+# This page is outdated. Refer to [this](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/Building-a-release) instead.
 
 # Packaging and creating a release
 
