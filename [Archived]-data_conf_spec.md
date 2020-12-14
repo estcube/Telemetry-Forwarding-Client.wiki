@@ -1,4 +1,4 @@
-# This page is outdated. Refer to [this](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/Configuration) instead.
+# This page is outdated. Refer to [this](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/Kaitai) instead.
 
 ## Telemetry Data Configuration Specification
 
