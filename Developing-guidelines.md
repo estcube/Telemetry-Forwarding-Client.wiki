@@ -22,12 +22,9 @@ This will set up a simple mocked TNC that will listen for connections on `localh
 
 ### Telemetry configuration
 
-The configuration of the AX.25 payload structure is specified in a [kaitai](http://kaitai.io/#what-is-it) file (`.ksy`).
+The configuration of the AX.25 payload structure is specified in [kaitai](http://kaitai.io/#what-is-it) files (`.ksy`). The client is able to download new versions of these files from the configured endpoints. All of the files are then overwritten to the configured path and the kaitai files are compiled into /src folder (overwriting the old ones).
 
-The configuration of the telemetry fields inside that structure, is specified in a json file. The client is able to download new versions of these files from the configured endpoints.
-Both files are then overwritten to the configured path and the kaitai file is compiled into the `src/icp.py` file (overwriting the old one).
-
-More information on the configuration files can be found in the [documentation](/doc/data_conf_spec.md).
+More information on the configuration files can be found in the [documentation](https://github.com/estcube/Telemetry-Forwarding-Client/wiki/Kaitai).
 
 ## Kaitai compiler
 
