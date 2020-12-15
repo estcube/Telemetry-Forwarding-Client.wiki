@@ -52,16 +52,7 @@ compile and move them manually: `kaitai-struct-compiler -t python main_kaitai.ks
 
 ## Front-end development
 
-The front-end consists of the `app` React application and the `data-lib` React component library.
-
-### data-lib
-
-The library contains reusable components for displaying the telemetry data in a dynamic way configurable through the
-[telemetry configuration](#telemetry-configuration) file.
-
-The core component there is `SatelliteData.tsx` which gets decoded telemetry packets and telemetry configuration as props.
-It renders the data charts and table.
-The supported chart types currently are `line` and `enum`, which correspond to line charts and timeline charts.
+The front-end consists of the `app` React application.
 
 ### app
 
@@ -84,4 +75,4 @@ It runs both the kissWriter and client for 7 seconds and then runs the checks in
 ### Testing the front-end
 
 The front-end tests can be run after installing the front-end dependencies and running `yarn test` in the `/frontend` folder.
-This runs the tests in both the `app` application and `data-lib` library.
+This runs the tests in both the `app` application.
