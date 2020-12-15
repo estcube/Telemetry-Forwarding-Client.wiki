@@ -9,7 +9,7 @@ As such you need the following to use the program properly:
 
 ## Using the client
 
-To be written
+Before starting the client, the correct configurations should be added to the configuration file (for example which port should the client listen for TNC connections). After starting the client, the client should start receiving packets from the TNC and relaying them to an endpoint (If relaying is turned on from the configuration). The frontend of the application can be accessed to changed the setting and view the received telemetry data.
 
 ## (Software defined) Radio setup
 
