@@ -1,6 +1,6 @@
-## Plugins used
+The frontend uses Grafana to display the telemetry data. A Grafana server has to run locally to display the data. The frontend is linked to the Grafana via a iframe. 
 
-The frontend uses Grafana to display the telemetry data. The frontend is linked to the Grafana via a iframe. 
+## Plugins used
 
 * [Grafana sqlite datasource](https://github.com/estcube/grafana-sqlite-datasource)
 * [Natel discrete panel](https://grafana.com/grafana/plugins/natel-discrete-panel)
