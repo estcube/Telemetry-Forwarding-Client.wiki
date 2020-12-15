@@ -60,6 +60,10 @@ The configuration page is rendered dynamically from the constraint values which 
 The supported field types are `int`, `float`, `str`, `bool` and `select` (dropdown selection).
 There are components for each field type available in the `ConfigurationFormFields` sub-folder.
 
+## Grafana
+
+Grafana dashboard can changed by changing the dashboard from the Grafana application (for login username: admin; password: admin). The changes are stored in the `grafana.db` file.
+
 ## Testing
 
 ### Testing the client
