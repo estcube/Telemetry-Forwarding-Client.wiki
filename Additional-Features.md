@@ -1,5 +1,3 @@
-# Telemetry Forwarding Client additional Features
-
 ## Relay of unrelayed packets
 
 Packets that are not successfully relayed are stored in the database and mark as unrelayed. When a connection is restored, the unrelayed packets are automatically relayed.
