@@ -30,7 +30,7 @@ The downloads for the package of latest release can be found [here](https://gith
 The windows package includes an `.exe` file with all the required dependencies. To start the application, run the `LaunchClient.bat` which will start the executable file which in turn will run the client and serve the front-end on the configured port.
 
 **For Debian based distros e.g. Ubuntu**
-Go into /client directory and **sudo sh linux_setup.sh** this will setup everything needed in your linux machine and will create a launcher in the root folder of this application where you can then launch it
+Go into /client directory and **NB!! sudo IS VERY IMPORTANT** **sudo sh linux_setup.sh** this will setup everything needed in your linux machine and will create a launcher in the root folder of this application where you can then launch it
 
 When client is running, you can open your browser, which has to have JavaScript enabled, and go to `localhost:5000` (if port 5000 was not changed in `configuration.ini`) to view the web front-end. The graphs and tables are displayed in Grafana.
 
